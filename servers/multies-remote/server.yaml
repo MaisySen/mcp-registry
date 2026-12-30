@@ -1,0 +1,24 @@
+name: multies-remote
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - email
+    - tasks
+    - crm
+    - collaboration
+    - remote
+about:
+  title: Multies
+  description: All-in-one small-business workspace with custom-domain email, shared inboxes, tasks, projects, docs, chat, CRM, meetings, invoices, and human-approved AI agent inboxes.
+  icon: https://www.google.com/s2/favicons?domain=multies.si&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://multies.si/api/v1/mcp
+oauth:
+  - provider: multies-remote
+    secret: multies-remote.personal_access_token
+    env: MULTIES_REMOTE_PERSONAL_ACCESS_TOKEN
